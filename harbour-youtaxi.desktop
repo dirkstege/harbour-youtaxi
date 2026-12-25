@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=harbour-youtaxi
+Exec=harbour-youtaxi
+Name=You.Taxi
+
+[X-Sailjail]
+OrganizationName=de.dirkstegemann
+ApplicationName=harbour-youtaxi
+Permissions=Internet;WebView;Location;Camera;Audio
