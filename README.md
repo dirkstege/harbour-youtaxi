@@ -1,4 +1,4 @@
 # harbour-youtaxi
 
 
-![Screenshot 1](screenshots/screen1.png)
+![Screenshot 1](screenshot/screen1.png)
